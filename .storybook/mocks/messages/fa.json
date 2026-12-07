@@ -1,0 +1,346 @@
+{
+  "Storybook": {
+    "card": { "title": "بارگذاری کارت", "content": "محتوای کارت" },
+    "accordion": {
+      "firstTitle": "بخش نخست",
+      "firstContent": "محتوای بخش نخست.",
+      "secondTitle": "بخش دوم",
+      "secondContent": "محتوای بخش دوم.",
+      "thirdTitle": "بخش سوم",
+      "thirdContent": "محتوای بخش سوم."
+    },
+    "attachment": {
+      "fileName": "مدرک-مشترک.pdf",
+      "error": "بارگذاری فایل ضمیمه ناموفق بود."
+    },
+    "tooltip": {
+      "trigger": "روی من بروید یا فوکوس کنید",
+      "top": "راهنما بالای دکمه",
+      "bottom": "راهنما پایین دکمه",
+      "left": "راهنما سمت چپ",
+      "right": "راهنما سمت راست",
+      "disabled": "راهنمای دکمه غیرفعال"
+    },
+    "button": {
+      "variants": {
+        "default": "پیش‌فرض",
+        "outline": "حاشیه‌دار",
+        "secondary": "ثانویه",
+        "ghost": "شفاف",
+        "destructive": "مخرب",
+        "link": "پیوند"
+      },
+      "sizes": {
+        "xs": "بسیار کوچک",
+        "sm": "کوچک",
+        "default": "پیش‌فرض",
+        "lg": "بزرگ",
+        "icon-xs": "آیکن بسیار کوچک",
+        "icon-sm": "آیکن کوچک",
+        "icon": "آیکن",
+        "icon-lg": "آیکن بزرگ"
+      },
+      "continue": "ادامه",
+      "download": "دانلود",
+      "saving": "در حال ذخیره",
+      "delete": "حذف"
+    },
+    "autocomplete": {
+      "label": "شهر",
+      "tehran": "تهران",
+      "shiraz": "شیراز",
+      "isfahan": "اصفهان",
+      "tabriz": "تبریز",
+      "multipleLabel": "شهرها",
+      "searchLabel": "جست‌وجوی شهرها",
+      "error": "لطفاً یک شهر انتخاب کنید."
+    },
+    "calendar": {
+      "label": "تاریخ",
+      "error": "انتخاب تاریخ الزامی است."
+    },
+    "pageLoading": {
+      "withMessage": "در حال دریافت اطلاعات مشترک...",
+      "sizes": {
+        "sm": "بارگذاری کوچک",
+        "md": "بارگذاری متوسط",
+        "lg": "بارگذاری بزرگ"
+      }
+    },
+    "alertDialog": {
+      "destructiveTitle": "آیا از حذف این اشتراک اطمینان دارید؟",
+      "destructiveDescription": "این عملیات غیرقابل بازگشت است و تمام داده‌های قبض پاک خواهند شد.",
+      "deleteConfirm": "بله، حذف کن",
+      "deleteTrigger": "حذف اشتراک",
+      "standardTitle": "درخواست ثبت شود؟",
+      "standardDescription": "پس از ثبت، درخواست شما برای بررسی ارسال می‌شود.",
+      "submitConfirm": "ثبت درخواست",
+      "submitTrigger": "ثبت درخواست",
+      "warningTitle": "آیا از ادامه این عملیات اطمینان دارید؟",
+      "warningDescription": "این تغییر ممکن است روی تنظیمات فعلی شما اثر بگذارد.",
+      "warningConfirm": "ادامه",
+      "warningTrigger": "نمایش هشدار",
+      "controlledTitle": "دیالوگ کنترل‌شده",
+      "controlledDescription": "وضعیت باز و بسته بودن این دیالوگ توسط کامپوننت والد کنترل می‌شود.",
+      "controlledConfirm": "متوجه شدم",
+      "controlledTrigger": "باز کردن دیالوگ کنترل‌شده"
+    },
+    "dialog": {
+      "open": "باز کردن مودال",
+      "openLongContent": "نمایش محتوای طولانی",
+      "title": "ویرایش اطلاعات مشترک",
+      "description": "اطلاعات زیر را به‌روزرسانی کنید و سپس تغییرات را ذخیره کنید.",
+      "nameLabel": "نام و نام خانوادگی",
+      "namePlaceholder": "نام و نام خانوادگی مشترک را وارد کنید",
+      "cancel": "انصراف",
+      "save": "ذخیره تغییرات",
+      "sizes": {
+        "sm": "کوچک",
+        "md": "متوسط",
+        "lg": "بزرگ"
+      },
+      "sizeDescription": "این مودال با اندازه {size} نمایش داده می‌شود.",
+      "longContentTitle": "شرایط و قوانین",
+      "longContentDescription": "این نمونه، اسکرول‌پذیری داخل محتوای مودال را نشان می‌دهد.",
+      "longContentItem": "آیتم محتوای قابل اسکرول شماره {index}.",
+      "openDelete": "باز کردن حذف",
+      "deleteTitle": "آیا از حذف این اشتراک اطمینان دارید؟",
+      "deleteDescription": "این عملیات غیرقابل بازگشت است و تمام داده‌های قبض پاک خواهند شد.",
+      "deleteConfirm": "بله، حذف کن"
+    },
+    "drawer": {
+      "open": "باز کردن پنل",
+      "openControlled": "باز کردن پنل کنترل‌شده",
+      "title": "اطلاعات مشترک",
+      "description": "اطلاعات مشترک را در زیر بررسی کنید.",
+      "content": "محتوای پنل در این بخش نمایش داده می‌شود.",
+      "footer": "ذخیره تغییرات",
+      "longContentTitle": "فعالیت مشترک",
+      "longContentDescription": "این نمونه اسکرول محتوای پنل را نشان می‌دهد.",
+      "longContentItem": "رکورد فعالیت {index}"
+    },
+    "checkbox": {
+      "label": "قوانین را می‌پذیرم",
+      "error": "پذیرفتن قوانین الزامی است."
+    },
+    "switch": {
+      "on": "روشن",
+      "off": "خاموش",
+      "disabled": "کلید غیرفعال",
+      "controlled": "کلید کنترل‌شده"
+    },
+    "formError": {
+      "default": "این فیلد الزامی است."
+    },
+    "input": {
+      "label": "نام و نام خانوادگی",
+      "placeholder": "نام خود را وارد کنید",
+      "error": "نام الزامی است.",
+      "disabledValue": "کاربر نمونه"
+    },
+    "textarea": {
+      "label": "پیام",
+      "placeholder": "پیام خود را بنویسید",
+      "disabledLabel": "پیام غیرفعال",
+      "disabledValue": "این پیام قابل ویرایش نیست.",
+      "error": "وارد کردن پیام الزامی است."
+    },
+    "otp": {
+      "label": "کد تأیید",
+      "error": "کد کامل را وارد کنید."
+    },
+    "radio": {
+      "label": "طرح",
+      "basic": "پایه",
+      "pro": "حرفه‌ای",
+      "error": "یک طرح انتخاب کنید."
+    },
+    "badge": {
+      "variants": {
+        "default": "اصلی",
+        "secondary": "ثانویه",
+        "success": "موفق",
+        "destructive": "خطا",
+        "warning": "هشدار",
+        "info": "اطلاعات",
+        "outline": "خنثی",
+        "electricity": "برق",
+        "gas": "گاز",
+        "water": "آب"
+      },
+      "sizes": { "sm": "کوچک", "md": "متوسط", "lg": "بزرگ" },
+      "examples": {
+        "active": "فعال",
+        "electricity": "اشتراک برق",
+        "gas": "اشتراک گاز",
+        "water": "اشتراک آب"
+      }
+    },
+    "table": {
+      "columns": {
+        "id": "شناسه مشترک",
+        "name": "مشترک",
+        "subscription": "اشتراک",
+        "amount": "مبلغ تراکنش",
+        "status": "وضعیت"
+      },
+      "status": { "active": "فعال", "pending": "در انتظار" },
+      "empty": "تراکنشی برای نمایش وجود ندارد.",
+      "filter": {
+        "label": "فیلتر مشترکین",
+        "placeholder": "جست‌وجو بر اساس مشترک یا اشتراک"
+      },
+      "headerFilters": {
+        "open": "باز کردن فیلتر {column}",
+        "apply": "اعمال",
+        "remove": "حذف فیلتر",
+        "idPlaceholder": "فیلتر بر اساس شناسه مشترک",
+        "namePlaceholder": "فیلتر بر اساس نام مشترک",
+        "subscriptionPlaceholder": "فیلتر بر اساس اشتراک",
+        "amountMin": "حداقل مبلغ تراکنش",
+        "amountMax": "حداکثر مبلغ تراکنش",
+        "createdAt": "تاریخ ثبت‌نام",
+        "createdFrom": "تاریخ ثبت‌نام از",
+        "createdTo": "تاریخ ثبت‌نام تا"
+      },
+      "actions": {
+        "column": "عملیات",
+        "edit": "ویرایش {name}",
+        "delete": "حذف {name}",
+        "cancel": "انصراف",
+        "save": "ذخیره تغییرات",
+        "requestFailed": "انجام درخواست با خطا مواجه شد.",
+        "editDialog": {
+          "title": "ویرایش مشترک",
+          "description": "نام مشترک را تغییر دهید و ذخیره کنید.",
+          "name": "نام مشترک"
+        },
+        "deleteDialog": {
+          "title": "{name} حذف شود؟",
+          "description": "این عملیات قابل بازگشت نیست.",
+          "confirm": "حذف مشترک"
+        }
+      },
+      "wide": {
+        "columns": {
+          "email": "ایمیل",
+          "phone": "تلفن",
+          "city": "شهر",
+          "address": "نشانی",
+          "paymentMethod": "روش پرداخت",
+          "lastPayment": "آخرین پرداخت",
+          "report": "مجوز"
+        },
+        "values": {
+          "email": "mina.rahimi@example.com",
+          "phone": "+۹۸ ۹۱۲ ۰۰۰ ۰۰۰۰",
+          "city": "تهران",
+          "address": "خیابان ولیعصر، انتهای خیابن مرداد، پلاک 277، واحد 5 تهران",
+          "paymentMethod": "پرداخت آنلاین",
+          "lastPayment": "۱۴۰۵/۰۶/۲۴",
+          "report": "مجوز فعال"
+        }
+      },
+      "records": [
+        { "id": "SUB-1042", "name": "مینا رحیمی", "subscription": "طرح ویژه" },
+        {
+          "id": "SUB-1043",
+          "name": "آرمان کریمی",
+          "subscription": "طرح استاندارد"
+        },
+        { "id": "SUB-1044", "name": "سارا محمدی", "subscription": "طرح ویژه" }
+      ]
+    },
+    "select": {
+      "label": "کشور",
+      "placeholder": "یک کشور انتخاب کنید",
+      "iran": "ایران",
+      "turkey": "ترکیه",
+      "error": "انتخاب کشور الزامی است."
+    },
+    "sampleButton": "دکمه نمونه",
+    "sampleInputPlaceholder": "متن پیش‌فرض برای تست...",
+    "sampleCardTitle": "عنوان کارت آزمایشی",
+    "skeleton": {
+      "cardLoading": "در حال بارگذاری اطلاعات قبض"
+    },
+    "alert": {
+      "variants": {
+        "default": {
+          "title": "اطلاع",
+          "description": "درخواست شما در حال بررسی است."
+        },
+        "destructive": {
+          "title": "پرداخت ناموفق بود",
+          "description": "اطلاعات پرداخت را بررسی و دوباره تلاش کنید."
+        },
+        "success": {
+          "title": "پرداخت موفق بود",
+          "description": "پرداخت شما ثبت شد."
+        },
+        "warning": {
+          "title": "مجوز به‌زودی منقضی می‌شود",
+          "description": "پیش از تاریخ انقضا، مجوز را تمدید کنید."
+        },
+        "info": {
+          "title": "به‌روزرسانی تعرفه",
+          "description": "تعرفه جدید انرژی در دسترس است."
+        }
+      }
+    },
+    "tabs": {
+      "electricity": "برق",
+      "gas": "گاز",
+      "water": "آب",
+      "electricityContent": "جزئیات قبض و مصرف برق.",
+      "gasContent": "جزئیات قبض و مصرف گاز.",
+      "waterContent": "جزئیات قبض و مصرف آب."
+    },
+    "sonner": {
+      "success": "پرداخت موفق بود",
+      "error": "پرداخت ناموفق بود",
+      "info": "به‌روزرسانی تعرفه",
+      "warning": "مجوز به‌زودی منقضی می‌شود"
+    },
+    "appTabs": {
+      "electricity": "برق",
+      "gas": "گاز",
+      "water": "آب",
+      "electricityContent": "جزئیات قبض و مصرف برق.",
+      "gasContent": "جزئیات قبض و مصرف گاز.",
+      "waterContent": "جزئیات قبض و مصرف آب."
+    },
+    "appAlert": {
+      "reference": {
+        "title": "هشدار مهم",
+        "separator": "—",
+        "messageStart": "یکی از مجوزهای شما تا",
+        "highlightedMessage": "۱۸ روز دیگر",
+        "messageEnd": "منقضی می‌شود",
+        "link": "مشاهده مجوز"
+      },
+      "variants": {
+        "default": {
+          "title": "اطلاع",
+          "description": "درخواست شما در حال بررسی است."
+        },
+        "success": {
+          "title": "پرداخت موفق بود",
+          "description": "پرداخت شما ثبت شد."
+        },
+        "warning": {
+          "title": "مجوز به‌زودی منقضی می‌شود",
+          "description": "پیش از تاریخ انقضا، مجوز را تمدید کنید."
+        },
+        "info": {
+          "title": "به‌روزرسانی تعرفه",
+          "description": "تعرفه جدید انرژی در دسترس است."
+        },
+        "destructive": {
+          "title": "پرداخت ناموفق بود",
+          "description": "اطلاعات پرداخت را بررسی و دوباره تلاش کنید."
+        }
+      }
+    }
+  }
+}

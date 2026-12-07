@@ -1,0 +1,354 @@
+{
+  "Storybook": {
+    "sampleButton": "Sample Button",
+    "sampleInputPlaceholder": "Default test placeholder...",
+    "sampleCardTitle": "Test Card Title",
+    "card": { "title": "Card loading", "content": "Card content" },
+    "accordion": {
+      "firstTitle": "First section",
+      "firstContent": "Content for the first section.",
+      "secondTitle": "Second section",
+      "secondContent": "Content for the second section.",
+      "thirdTitle": "Third section",
+      "thirdContent": "Content for the third section."
+    },
+    "attachment": {
+      "fileName": "subscriber-document.pdf",
+      "error": "The attachment could not be uploaded."
+    },
+    "tooltip": {
+      "trigger": "Hover or focus me",
+      "top": "Tooltip above the trigger",
+      "bottom": "Tooltip below the trigger",
+      "left": "Tooltip to the left",
+      "right": "Tooltip to the right",
+      "disabled": "Tooltip for a disabled button"
+    },
+    "button": {
+      "continue": "Continue",
+      "download": "Download",
+      "saving": "Saving",
+      "delete": "Delete",
+      "variants": {
+        "default": "Default",
+        "outline": "Outline",
+        "secondary": "Secondary",
+        "ghost": "Ghost",
+        "destructive": "Destructive",
+        "link": "Link"
+      },
+      "sizes": {
+        "xs": "Extra small",
+        "sm": "Small",
+        "default": "Default",
+        "lg": "Large",
+        "icon-xs": "Extra small icon",
+        "icon-sm": "Small icon",
+        "icon": "Icon",
+        "icon-lg": "Large icon"
+      }
+    },
+    "autocomplete": {
+      "label": "City",
+      "tehran": "Tehran",
+      "shiraz": "Shiraz",
+      "isfahan": "Isfahan",
+      "tabriz": "Tabriz",
+      "multipleLabel": "Cities",
+      "searchLabel": "Search cities",
+      "error": "Please select a city."
+    },
+    "calendar": {
+      "label": "Date",
+      "error": "Selecting a date is required."
+    },
+    "pageLoading": {
+      "withMessage": "Loading subscriber information...",
+      "sizes": {
+        "sm": "Small loading indicator",
+        "md": "Medium loading indicator",
+        "lg": "Large loading indicator"
+      }
+    },
+    "alertDialog": {
+      "destructiveTitle": "Are you sure you want to delete this subscription?",
+      "destructiveDescription": "This action cannot be undone and will remove all bill data.",
+      "deleteConfirm": "Yes, delete it",
+      "deleteTrigger": "Delete subscription",
+      "standardTitle": "Submit the application?",
+      "standardDescription": "Your application will be sent for review after submission.",
+      "submitConfirm": "Submit application",
+      "submitTrigger": "Submit application",
+      "warningTitle": "Are you sure you want to continue?",
+      "warningDescription": "This change may affect your current settings.",
+      "warningConfirm": "Continue",
+      "warningTrigger": "Show warning",
+      "controlledTitle": "Controlled dialog",
+      "controlledDescription": "The parent component controls whether this dialog is open.",
+      "controlledConfirm": "Understood",
+      "controlledTrigger": "Open controlled dialog"
+    },
+    "dialog": {
+      "open": "Open modal",
+      "openLongContent": "Open long content",
+      "title": "Edit subscriber details",
+      "description": "Update the details below, then save your changes.",
+      "nameLabel": "Full name",
+      "namePlaceholder": "Enter the subscriber's full name",
+      "cancel": "Cancel",
+      "save": "Save changes",
+      "sizes": {
+        "sm": "Small",
+        "md": "Medium",
+        "lg": "Large"
+      },
+      "sizeDescription": "This is the {size} modal size.",
+      "longContentTitle": "Terms and conditions",
+      "longContentDescription": "This example demonstrates scrolling within the modal content.",
+      "longContentItem": "Scrollable content item {index}.",
+      "openDelete": "Open deletion",
+      "deleteTitle": "Are you sure you want to delete this subscription?",
+      "deleteDescription": "This action cannot be undone and will remove all bill data.",
+      "deleteConfirm": "Yes, delete it"
+    },
+    "drawer": {
+      "open": "Open drawer",
+      "openControlled": "Open controlled drawer",
+      "title": "Subscriber details",
+      "description": "Review the subscriber information below.",
+      "content": "Drawer content is displayed here.",
+      "footer": "Save changes",
+      "longContentTitle": "Subscriber activity",
+      "longContentDescription": "This example demonstrates scrolling drawer content.",
+      "longContentItem": "Activity record {index}"
+    },
+    "checkbox": {
+      "label": "Accept terms",
+      "error": "You must accept the terms."
+    },
+    "switch": {
+      "on": "Enabled",
+      "off": "Disabled",
+      "disabled": "Unavailable switch",
+      "controlled": "Controlled switch"
+    },
+    "formError": {
+      "default": "This field is required."
+    },
+    "input": {
+      "label": "Full name",
+      "placeholder": "Enter your name",
+      "error": "Name is required.",
+      "disabledValue": "Jane Doe"
+    },
+    "textarea": {
+      "label": "Message",
+      "placeholder": "Write your message",
+      "disabledLabel": "Unavailable message",
+      "disabledValue": "This message cannot be edited.",
+      "error": "A message is required."
+    },
+    "otp": {
+      "label": "Verification code",
+      "error": "Enter the complete code."
+    },
+    "radio": {
+      "label": "Plan",
+      "basic": "Basic",
+      "pro": "Pro",
+      "error": "Select a plan."
+    },
+    "badge": {
+      "variants": {
+        "default": "Primary",
+        "secondary": "Secondary",
+        "success": "Success",
+        "destructive": "Danger",
+        "warning": "Warning",
+        "info": "Information",
+        "outline": "Neutral",
+        "electricity": "Electricity",
+        "gas": "Gas",
+        "water": "Water"
+      },
+      "sizes": { "sm": "Small", "md": "Medium", "lg": "Large" },
+      "examples": {
+        "active": "Active",
+        "electricity": "Electricity service",
+        "gas": "Gas service",
+        "water": "Water service"
+      }
+    },
+    "table": {
+      "columns": {
+        "id": "Subscriber ID",
+        "name": "Subscriber",
+        "subscription": "Subscription",
+        "amount": "Transaction amount",
+        "status": "Status"
+      },
+      "status": { "active": "Active", "pending": "Pending" },
+      "empty": "There are no subscriber transactions to show.",
+      "filter": {
+        "label": "Filter subscribers",
+        "placeholder": "Filter by subscriber or subscription"
+      },
+      "headerFilters": {
+        "open": "Open filter for {column}",
+        "apply": "Apply",
+        "remove": "Remove filter",
+        "idPlaceholder": "Filter by subscriber ID",
+        "namePlaceholder": "Filter by subscriber name",
+        "subscriptionPlaceholder": "Filter by subscription",
+        "amountMin": "Minimum transaction amount",
+        "amountMax": "Maximum transaction amount",
+        "createdAt": "Registration date",
+        "createdFrom": "Registration date from",
+        "createdTo": "Registration date to"
+      },
+      "actions": {
+        "column": "Actions",
+        "edit": "Edit {name}",
+        "delete": "Delete {name}",
+        "cancel": "Cancel",
+        "save": "Save changes",
+        "requestFailed": "The request could not be completed.",
+        "editDialog": {
+          "title": "Edit subscriber",
+          "description": "Update the subscriber name and save the changes.",
+          "name": "Subscriber name"
+        },
+        "deleteDialog": {
+          "title": "Delete {name}?",
+          "description": "This action cannot be undone.",
+          "confirm": "Delete subscriber"
+        }
+      },
+      "wide": {
+        "columns": {
+          "email": "Email",
+          "phone": "Phone",
+          "city": "City",
+          "address": "Address",
+          "paymentMethod": "Payment method",
+          "lastPayment": "Last payment",
+          "report": "Permit"
+        },
+        "values": {
+          "email": "mina.rahimi@example.com",
+          "phone": "+98 912 000 0000",
+          "city": "Tehran",
+          "address": "Valiasr Street, Tehran",
+          "paymentMethod": "Online payment",
+          "lastPayment": "2026-09-15",
+          "report": "Active permit"
+        }
+      },
+      "records": [
+        {
+          "id": "SUB-1042",
+          "name": "Mina Rahimi",
+          "subscription": "Premium plan"
+        },
+        {
+          "id": "SUB-1043",
+          "name": "Arman Karimi",
+          "subscription": "Standard plan"
+        },
+        {
+          "id": "SUB-1044",
+          "name": "Sara Mohammadi",
+          "subscription": "Premium plan"
+        }
+      ]
+    },
+    "select": {
+      "label": "Country",
+      "placeholder": "Select a country",
+      "iran": "Iran",
+      "turkey": "Turkey",
+      "error": "Country is required."
+    },
+    "skeleton": {
+      "cardLoading": "Loading bill information"
+    },
+    "alert": {
+      "variants": {
+        "default": {
+          "title": "Notice",
+          "description": "Your request is being processed."
+        },
+        "destructive": {
+          "title": "Payment failed",
+          "description": "Please review your payment details and try again."
+        },
+        "success": {
+          "title": "Payment successful",
+          "description": "Your payment has been recorded."
+        },
+        "warning": {
+          "title": "Permit expires soon",
+          "description": "Renew your permit before its expiry date."
+        },
+        "info": {
+          "title": "New tariff update",
+          "description": "A new energy tariff is now available."
+        }
+      }
+    },
+    "tabs": {
+      "electricity": "Electricity",
+      "gas": "Gas",
+      "water": "Water",
+      "electricityContent": "Electricity bill and consumption details.",
+      "gasContent": "Gas bill and consumption details.",
+      "waterContent": "Water bill and consumption details."
+    },
+    "sonner": {
+      "success": "Payment successful",
+      "error": "Payment failed",
+      "info": "New tariff update",
+      "warning": "Permit expires soon"
+    },
+    "appTabs": {
+      "electricity": "Electricity",
+      "gas": "Gas",
+      "water": "Water",
+      "electricityContent": "Electricity bill and consumption details.",
+      "gasContent": "Gas bill and consumption details.",
+      "waterContent": "Water bill and consumption details."
+    },
+    "appAlert": {
+      "reference": {
+        "title": "Important notice",
+        "separator": "—",
+        "messageStart": "One of your permits expires in",
+        "highlightedMessage": "18 days",
+        "messageEnd": "",
+        "link": "View permit"
+      },
+      "variants": {
+        "default": {
+          "title": "Notice",
+          "description": "Your request is being processed."
+        },
+        "success": {
+          "title": "Payment successful",
+          "description": "Your payment has been recorded."
+        },
+        "warning": {
+          "title": "Permit expires soon",
+          "description": "Renew your permit before its expiry date."
+        },
+        "info": {
+          "title": "New tariff update",
+          "description": "A new energy tariff is now available."
+        },
+        "destructive": {
+          "title": "Payment failed",
+          "description": "Please review your payment details and try again."
+        }
+      }
+    }
+  }
+}

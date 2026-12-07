@@ -1,0 +1,823 @@
+{
+  "Common": {
+    "loading": "در حال بارگذاری ...",
+    "cancel": "انصراف",
+    "confirm": "تایید",
+    "currency": "تومان",
+    "attachment": {
+      "dropzone": "فایل را اینجا رها کنید یا انتخاب کنید",
+      "selectFile": "انتخاب فایل",
+      "maxSize": "حداکثر حجم فایل: {size}",
+      "maxSizeError": "حجم فایل نباید بیش از {size} باشد.",
+      "sizeBytes": "{size} بایت",
+      "sizeKilobytes": "{size} کیلوبایت",
+      "sizeMegabytes": "{size} مگابایت",
+      "uploading": "در حال بارگذاری {progress}٪",
+      "uploadError": "بارگذاری نشد",
+      "download": "دانلود {name}",
+      "remove": "حذف {name}",
+      "retry": "تلاش مجدد برای بارگذاری {name}",
+      "done": "بارگذاری شد"
+    },
+    "theme": {
+      "loading": "در حال بارگذاری تنظیمات پوسته",
+      "switchTo": "تغییر پوسته به حالت {theme}",
+      "light": "روشن",
+      "dark": "تیره"
+    },
+    "table": {
+      "noData": "داده‌ای برای نمایش وجود ندارد.",
+      "rowNumber": "ردیف",
+      "page": "صفحه",
+      "of": "از",
+      "rowsPerPage": "تعداد ردیف در صفحه",
+      "next": "صفحه بعد",
+      "previous": "صفحه قبل",
+      "applyFilters": "اعمال",
+      "removeFilter": "حذف فیلتر",
+      "clearFilters": "پاک کردن فیلترها"
+    },
+    "pagination": {
+      "navigation": "ناوبری صفحه‌بندی",
+      "previous": "قبلی",
+      "next": "بعدی",
+      "goToPage": "برو به صفحه {page}"
+    },
+    "progress": {
+      "ariaLabel": "پیشرفت",
+      "fileUploading": "بارگذاری فایل",
+      "completed": "تکمیل شد",
+      "restart": "شروع مجدد",
+      "storageQuotaUsage": "مصرف حجم / سهمیه",
+      "fileName": "مدارک-مشترک.zip",
+      "percent": "{value}٪",
+      "storageUsed": "۷.۲ گیگابایت از ۱۰ گیگابایت مصرف شده",
+      "indeterminate": "میزان پیشرفت در حال محاسبه است",
+      "rtlDirectionCheck": "بررسی جهت RTL"
+    },
+    "scrollArea": {
+      "title": "ناحیه پیمایش",
+      "verticalWithMaxHeight": "پیمایش عمودی با حداکثر ارتفاع",
+      "horizontal": "پیمایش افقی",
+      "both": "پیمایش افقی و عمودی",
+      "rtlDirectionCheck": "بررسی جهت RTL",
+      "item": "مورد {index}"
+    },
+    "separator": {
+      "sectionA": "بخش اول",
+      "sectionB": "بخش دوم",
+      "rtlCheck": "بررسی جهت RTL",
+      "horizontal": "جداکننده افقی",
+      "vertical": "جداکننده عمودی",
+      "spacingSm": "فاصله کم",
+      "spacingMd": "فاصله متوسط",
+      "spacingLg": "فاصله زیاد"
+    },
+    "lineChart": {
+      "title": "روند مصرف برق",
+      "subtitle": "شناسه قبض: ۹۸۰۱۱۲۴۵۶۷۷۳۰۱ · دوره ۱۲ ماهه · واحد: kWh",
+      "seriesLabel": "مصرف",
+      "selectedRangeLabel": "بازه انتخاب‌شده",
+      "value": "{value}",
+      "months": {
+        "mehr": "مهر",
+        "aban": "آبان",
+        "azar": "آذر",
+        "dey": "دی",
+        "bahman": "بهمن",
+        "esfand": "اسفند",
+        "farvardin": "فروردین",
+        "ordibehesht": "اردیبهشت",
+        "khordad": "خرداد",
+        "tir": "تیر",
+        "mordad": "مرداد",
+        "shahrivar": "شهریور"
+      },
+      "years": {
+        "1404": "۱۴۰۴",
+        "1405": "۱۴۰۵"
+      }
+    }
+  },
+  "PageLoading": {
+    "message": "در حال بارگذاری ...",
+    "logoAlt": "لوگو ساما"
+  },
+  "Auth": {
+    "resendTo": "ارسال مجدد کد تا",
+    "resend": "ارسال مجدد کد تایید"
+  },
+  "Form": {
+    "delete": "حذف",
+    "submit": "ثبت اطلاعات"
+  },
+  "AlertDialog": {
+    "confirm": "تایید",
+    "cancel": "انصراف"
+  },
+  "Dialog": {
+    "close": "بستن پنجره"
+  },
+  "Drawer": {
+    "close": "بستن پنل"
+  },
+  "Autocomplete": {
+    "selectOption": "یک گزینه را انتخاب کنید",
+    "search": "جستجو...",
+    "noOptionsFound": "گزینه‌ای پیدا نشد."
+  },
+  "Sidebar": {
+    "brand": "پنل مشترکین انرژی",
+    "brandInfo": "اطلاعات شما، یکجا و به‌روز",
+    "navigation": "ناوبری اصلی",
+    "dashboard": "خانه",
+    "bills": "قبض های من",
+    "reports": "گزارش مصرف",
+    "subscribers": "پرونده مشترک",
+    "users": "کاربران و دسترسی ها",
+    "support": "پشتیبانی",
+    "settings": "تنظیمات حساب کاربری",
+    "selectedPermit": "مجوز انتخاب‌شده",
+    "reportName": "پروانه بهره‌برداری کارخانه مرکزی",
+    "reportLocation": "شهرک صنعتی شمس‌آباد",
+    "expired": "منقضی شده",
+    "changeReport": "تغییر مجوز",
+    "subscriberServices": "خدمات مشترکین",
+    "open": "باز کردن منوی کناری",
+    "close": "بستن منوی کناری"
+  },
+  "PermitSelectionHeader": {
+    "title": "انتخاب مجوز",
+    "subtitle": "مجوز موردنظر خود را برای ورود به پنل انتخاب کنید."
+  },
+  "DashboardHeader": {
+    "pages": {
+      "dashboard": {
+        "title": "خانه",
+        "subtitle": "خوش آمدید؛ وضعیت انرژی شما در یک نگاه"
+      },
+      "bills": {
+        "title": "قبض‌های من",
+        "subtitle": "مشاهده قبوض برق و گاز مجوز انتخاب‌شده و دسترسی به جزئیات هر قبض"
+      },
+      "reports": {
+        "title": "گزارش مصرف",
+        "subtitle": "مصرف انرژی خود را بررسی کنید"
+      },
+      "subscribers": {
+        "title": "پرونده مشترک",
+        "subtitle": "اطلاعات ثبت‌شده مشترک حقوقی و شناسه‌های قبض مجوز انتخاب‌شده"
+      },
+      "users": {
+        "title": "کاربران و دسترسی‌ها",
+        "subtitle": "کاربران و سطح دسترسی آن‌ها را مدیریت کنید"
+      },
+      "settings": {
+        "title": "تنظیمات حساب کاربری",
+        "subtitle": "تنظیمات حساب خود را مدیریت کنید"
+      },
+      "support": {
+        "title": "درخواست‌های پشتیبانی",
+        "subtitle": "ثبت درخواست پشتیبانی، پیگیری وضعیت و مشاهده پاسخ کارشناسان"
+      }
+    },
+    "notifications": "اعلان‌ها",
+    "accountMenu": "باز کردن منوی حساب کاربری",
+    "accountName": "شرکت صنایع آریا",
+    "accountType": "حساب مشترک حقوقی",
+    "signedIn": "وضعیت ورود: فعال",
+    "signOut": "خروج از حساب",
+    "userName": "علی رضایی"
+  },
+  "DashboardSummary": {
+    "currency": "تومان",
+    "electricity": {
+      "title": "اشتراک‌های برق",
+      "valueLabel": "شناسه"
+    },
+    "gas": {
+      "title": "اشتراک‌های گاز",
+      "valueLabel": "شناسه"
+    },
+    "water": {
+      "title": "اشتراک‌های آب",
+      "valueLabel": "شناسه"
+    },
+    "unpaidBills": {
+      "title": "قبوض پرداخت‌نشده",
+      "valueLabel": "قبض",
+      "totalLabel": "مجموع"
+    }
+  },
+  "StateCard": {
+    "currency": "تومان",
+    "debt": {
+      "title": "مجموع بدهی قبوض",
+      "description": "{count} قبض پرداخت‌نشده • {overdue}",
+      "noOverdue": "بدون بدهی معوق",
+      "overdue": "{amount} تومان بدهی معوق"
+    },
+    "caseStatus": {
+      "title": "وضعیت پرونده",
+      "active": "فعال",
+      "description": "پرونده مشترک تأیید شده است"
+    },
+    "samaCode": {
+      "title": "کد ساما",
+      "description": "شناسه یکتای شما در سامانه"
+    }
+  },
+  "Home": { "title": "خانه" },
+  "Landing": {
+    "title": "پرتال مشترکین ساما",
+    "description": "اطلاعات شما، یکجا و به‌روز"
+  },
+  "AppAlert": {
+    "title": "هشدار مهم",
+    "separator": "—",
+    "messageStart": "یکی از مجوزهای شما تا",
+    "highlightedMessage": "۱۸ روز دیگر",
+    "messageEnd": "منقضی می‌شود",
+    "link": "مشاهده مجوز"
+  },
+  "Login": { "title": "ورود" },
+  "Register": { "title": "ثبت نام" },
+  "ForgotPassword": { "title": "فراموشی رمز عبور" },
+  "Reports": { "title": "گزارش مصرف" },
+  "Users": { "title": "کاربران و دسترسی ها" },
+  "Settings": { "title": "تنظیمات حساب کاربری" },
+  "Bills": {
+    "title": "قبض های من",
+    "errorLoadingPage": "خطا در بارگذاری صفحه ی صورت حساب!",
+    "errorMessage": "دریافت اطلاعات قبوض با مشکل مواجه شد.",
+    "retry": "تلاش مجدد",
+    "listTitle": "شناسه‌های قبض این مجوز",
+    "registeredCount": "{count} شناسه ثبت شده",
+    "sortBy": "مرتب‌سازی: جدیدترین تاریخ صدور",
+    "sortLabel": "مرتب‌سازی قبض‌ها",
+    "sortPrefix": "مرتب‌سازی:",
+    "sortOptions": {
+      "idDesc": "جدیدترین شناسه قبض",
+      "idAsc": "قدیمی‌ترین شناسه قبض",
+      "amountDesc": "بیشترین مبلغ قبض",
+      "amountAsc": "کمترین مبلغ قبض"
+    },
+    "filters": {
+      "searchPlaceholder": "جستجو با شناسه قبض",
+      "energyType": "نوع انرژی",
+      "status": "وضعیت پرداخت",
+      "all": "همه"
+    },
+    "columns": {
+      "energy": "نوع انرژی",
+      "id": "شناسه قبض",
+      "account": "نام یا عنوان اشتراک",
+      "period": "آخرین دوره",
+      "amount": "مبلغ آخرین قبض",
+      "paymentStatus": "وضعیت پرداخت",
+      "actions": "عملیات"
+    },
+    "energy": { "electricity": "برق", "gas": "گاز", "water": "آب" },
+    "status": {
+      "paid": "پرداخت شده",
+      "unpaid": "پرداخت نشده",
+      "pending": "در حال بررسی"
+    },
+    "periods": { "shahrivar": "شهریور ۱۴۰۵", "mordad": "مرداد ۱۴۰۵" },
+    "accounts": {
+      "centralPlant": "کارخانه مرکزی — خط تولید ۱",
+      "centralPlantGenerator": "کارخانه مرکزی — موتورخانه",
+      "warehouseTwo": "انبار شماره ۲",
+      "centralOffice": "ساختمان اداری مرکزی",
+      "centralOfficeHeating": "ساختمان اداری — گرمایش",
+      "specialElectricity": "پست برق اختصاصی"
+    },
+    "locations": {
+      "shamsAbad": "شهرک صنعتی شمس‌آباد",
+      "karaj": "جاده مخصوص کرج، کیلومتر ۱۴",
+      "tehran": "تهران، خیابان بهارستان"
+    },
+    "currency": "تومان",
+    "dueIn": "{day} روز تا سررسید",
+    "overdue": "{day} روز گذشته",
+    "paidOn": "تسویه در {day} {month}",
+    "viewDetails": "مشاهده جزئیات",
+    "details": {
+      "pageTitle": "جزئیات قبض",
+      "backToBills": "بازگشت به قبض‌های من",
+      "error": "دریافت اطلاعات قبض با مشکل مواجه شد.",
+      "notFound": "قبض درخواستی پیدا نشد.",
+      "summary": {
+        "energy": "نوع انرژی",
+        "billId": "شناسه قبض",
+        "period": "آخرین دوره قبض",
+        "amount": "مبلغ قبض",
+        "status": "وضعیت پرداخت"
+      },
+      "tabs": {
+        "label": "بخش‌های جزئیات قبض",
+        "original": "اصل قبض",
+        "consumption": "سوابق مصرف انرژی",
+        "paymentHistory": "سوابق پرداخت",
+        "empty": "{section} به‌زودی در دسترس خواهد بود."
+      },
+      "consumptionHistory": {
+        "summary": {
+          "total": "مجموع {value} {unit}",
+          "average": "میانگین {value} {unit} در هر دوره",
+          "increase": "{value}% افزایش نسبت به دوره قبل",
+          "decrease": "{value}% کاهش نسبت به دوره قبل"
+        },
+        "chart": {
+          "title": "روند مصرف انرژی",
+          "subtitle": "شناسه قبض: {id} · واحد: {unit}",
+          "series": "مصرف ماهانه",
+          "selectedRange": "بازه انتخاب‌شده",
+          "rangeButton": "بازه: {from} تا {to}",
+          "from": "انتخاب شروع",
+          "to": "انتخاب پایان",
+          "years": { "previous": "۱۴۰۴", "current": "۱۴۰۵" }
+        },
+        "tableTitle": "سوابق مصرف",
+        "tableNotice": "برای مشاهده همه ستون‌ها، جدول را افقی پیمایش کنید",
+        "columns": {
+          "year": "سال",
+          "period": "دوره",
+          "issuedAt": "تاریخ صدور",
+          "status": "وضعیت",
+          "startDate": "از تاریخ",
+          "endDate": "تا تاریخ",
+          "consumption": "میزان مصرف",
+          "dailyAverage": "میانگین مصرف روزانه",
+          "payableAmount": "مبلغ قابل پرداخت",
+          "periodAmount": "مبلغ دوره"
+        },
+        "error": "دریافت سوابق مصرف با مشکل مواجه شد.",
+        "retry": "تلاش مجدد",
+        "empty": "سابقه مصرفی برای نمایش وجود ندارد."
+      },
+      "paymentHistory": {
+        "title": "سوابق پرداخت",
+        "count": "{count} پرداخت برای شناسه قبض {id}",
+        "searchPlaceholder": "جستجو با کد پیگیری، بانک یا تاریخ",
+        "empty": "سابقه پرداختی مطابق جستجوی شما پیدا نشد.",
+        "columns": {
+          "date": "تاریخ پرداخت",
+          "amount": "مبلغ پرداختی",
+          "bank": "نام بانک",
+          "trackingCode": "کد پیگیری",
+          "channel": "کانال پرداخت"
+        },
+        "banks": {
+          "Mellat": "بانک ملت",
+          "Melli Iran": "بانک ملی ایران",
+          "Saman": "بانک سامان",
+          "Tejarat": "بانک تجارت"
+        },
+        "channels": {
+          "onlineGateway": "درگاه اینترنتی",
+          "mobileBank": "همراه‌بانک",
+          "autoDebit": "پرداخت خودکار"
+        }
+      },
+      "subscription": {
+        "title": "مشخصات اشتراک",
+        "accountTitle": "عنوان اشتراک",
+        "energyType": "نوع انرژی",
+        "id": "شناسه قبض",
+        "location": "نشانی محل مصرف",
+        "subscriber": "نام مشترک"
+      },
+      "bill": {
+        "title": "مشخصات قبض",
+        "period": "دوره قبض",
+        "startDate": "تاریخ شروع دوره",
+        "endDate": "تاریخ پایان دوره",
+        "consumption": "میزان مصرف دوره",
+        "issuedAt": "تاریخ صدور قبض",
+        "dueDate": "مهلت پرداخت"
+      },
+      "amount": {
+        "title": "مبالغ قبض",
+        "period": "مبلغ دوره",
+        "tax": "ارزش افزوده",
+        "fee": "عوارض انرژی",
+        "insurance": "بیمه",
+        "previousDebt": "بدهی پیشین",
+        "payable": "مبلغ قابل پرداخت"
+      },
+      "payment": {
+        "payable": "مبلغ قابل پرداخت",
+        "status": "وضعیت پرداخت",
+        "dueDate": "مهلت پرداخت",
+        "dueDateWithRemaining": "{date} ({count} روز مانده)",
+        "dueDateOverdue": "{date} ({count} روز گذشته)",
+        "billId": "شناسه قبض",
+        "paymentId": "شناسه پرداخت",
+        "trackingCode": "کد پیگیری پرداخت",
+        "notices": {
+          "pendingTitle": "وضعیت پرداخت در حال بررسی است",
+          "pending": "تا مشخص شدن نتیجه، امکان پرداخت مجدد وجود ندارد.",
+          "paidTitle": "پرداخت شما با موفقیت توسط بانک تأیید شد.",
+          "paid": "تاریخ پرداخت: {date}"
+        },
+        "actions": {
+          "pay": "پرداخت قبض",
+          "checkStatus": "بررسی وضعیت پرداخت",
+          "download": "دانلود قبض"
+        }
+      }
+    },
+    "latestBills": {
+      "title": "آخرین قبض‌ها",
+      "unpaidCount": "{count} قبض نیازمند پرداخت",
+      "error": "دریافت آخرین قبض‌ها با مشکل مواجه شد.",
+      "retry": "تلاش مجدد",
+      "empty": "قبضی برای نمایش وجود ندارد.",
+      "card": {
+        "title": "آخرین قبض {energy}",
+        "dueDate": "مهلت پرداخت",
+        "period": "دوره قبض",
+        "pay": "پرداخت قبض",
+        "settled": "پرداخت شده",
+        "viewDetails": "مشاهده قبض"
+      }
+    },
+    "empty": "قبضی با فیلترهای انتخاب‌شده پیدا نشد.",
+    "emptySearch": "قبضی با مشخصات جست‌وجوشده یافت نشد.",
+    "emptyByPermit": "برای مجوز انتخاب‌شده هیچ شناسه قبضی یافت نشد.",
+    "changePermit": "تغییر مجوز",
+    "pagination": {
+      "previous": "صفحه قبل",
+      "next": "صفحه بعد",
+      "page": "صفحه {page}",
+      "summary": "نمایش ۱ تا {count} از ۸"
+    }
+  },
+  "Subscribers": {
+    "title": "مشترکین",
+    "stateCards": {
+      "samaCode": {
+        "title": "کد ساما",
+        "description": "مختص مجوز انتخاب‌شده"
+      },
+      "caseStatus": {
+        "title": "وضعیت پرونده",
+        "active": "فعال",
+        "description": "پرونده مشترک تأیید شده است"
+      },
+      "billIdentifiers": {
+        "title": "شناسه‌های قبض مرتبط",
+        "description": "ثبت‌شده برای مجوز انتخاب‌شده",
+        "countLabel": "شناسه",
+        "count": "5"
+      }
+    },
+    "Error": {
+      "title": "مجوز انتخاب‌شده منقضی شده است.",
+      "messageStart": "اطلاعات پرونده و شناسه‌ها فقط قابل مشاهده است و افزودن یا حذف شناسه امکان‌پذیر نیست."
+    },
+    "profile": {
+      "error": "دریافت اطلاعات پرونده با مشکل مواجه شد.",
+      "retry": "تلاش مجدد",
+      "types": {
+        "individual": "حقیقی",
+        "legal": "حقوقی"
+      },
+      "details": {
+        "title": {
+          "individual": "اطلاعات ثبت‌شده مشترک",
+          "legal": "اطلاعات ثبت‌شده سازمان"
+        },
+        "companyName": "نام شرکت",
+        "nationalId": "شناسه ملی",
+        "firstName": "نام",
+        "lastName": "نام خانوادگی",
+        "permitHolderNationalCode": "کد ملی دارنده مجوز",
+        "dateOfBirth": "تاریخ تولد",
+        "mobile": "شماره موبایل",
+        "province": "استان",
+        "postalCode": "کد پستی",
+        "address": "آدرس"
+      },
+      "permit": {
+        "title": "اطلاعات مجوز",
+        "organization": "سازمان متولی",
+        "businessId": "شناسه کسب و کار",
+        "guildCode": "کد صنفی",
+        "holderType": "نوع دارنده مجوز",
+        "issueDate": "تاریخ صدور مجوز",
+        "expiryDate": "تاریخ اعتبار مجوز / اعلام وضعیت",
+        "activityType": "نوع فعالیت"
+      }
+    },
+    "billIdentifiers": {
+      "title": "شناسه‌های قبض مرتبط",
+      "description": "{count} شناسه ثبت شده برای مجوز انتخاب شده",
+      "columns": {
+        "energyType": "نوع انرژی",
+        "id": "شناسه قبض / اشتراک",
+        "accountTitle": "عنوان یا مشخصات اشتراک",
+        "status": "وضعیت شناسه / درخواست",
+        "actions": "عملیات"
+      },
+      "energy": {
+        "electricity": "برق",
+        "gas": "گاز",
+        "water": "آب"
+      },
+      "status": {
+        "active": "فعال",
+        "removalPending": "در انتظار بررسی حذف"
+      },
+      "actions": {
+        "add": "افزودن شناسه",
+        "requestRemoval": "درخواست حذف",
+        "removalRequested": "درخواست ثبت شد"
+      },
+      "notice": "افزودن شناسه پس از اعتبارسنجی بدون نیاز به تأیید کارشناس ثبت می‌شود. حذف شناسه با ثبت درخواست و تأیید کارشناس انجام می‌شود و تا زمان تأیید، شناسه و سوابق قبوض و پرداخت‌های آن حفظ می‌شود.",
+      "error": "دریافت شناسه‌های قبض با مشکل مواجه شد.",
+      "retry": "تلاش مجدد",
+      "empty": "هنوز شناسه قبضی برای این مجوز ثبت نشده است.",
+      "dialog": {
+        "title": "افزودن شناسه قبض",
+        "description": "شناسه جدید به مجوز انتخاب‌شده اضافه می‌شود.",
+        "selectedPermit": "مجوز انتخاب‌شده",
+        "noPermit": "مجوزی انتخاب نشده است",
+        "energyType": "نوع انرژی",
+        "identifier": {
+          "electricity": "شناسه قبض برق",
+          "gas": "شماره اشتراک گاز",
+          "water": "شناسه قبض آب"
+        },
+        "identifierPlaceholder": {
+          "electricity": "شناسه قبض برق را وارد کنید",
+          "gas": "شماره اشتراک گاز را وارد کنید",
+          "water": "شناسه قبض آب را وارد کنید"
+        },
+        "identifierHint": "شناسه پیش از ثبت اعتبارسنجی و تکراری‌بودن آن برای این مجوز بررسی می‌شود.",
+        "submissionError": "ثبت شناسه انجام نشد. لطفا دوباره تلاش کنید.",
+        "success": "شناسه با موفقیت افزوده شد.",
+        "cancel": "انصراف",
+        "submit": "افزودن شناسه",
+        "energy": {
+          "electricity": "برق",
+          "gas": "گاز",
+          "water": "آب"
+        },
+        "validation": {
+          "electricityRequired": "شناسه قبض برق را وارد کنید.",
+          "gasRequired": "شماره اشتراک گاز را وارد کنید.",
+          "waterRequired": "شناسه قبض آب را وارد کنید.",
+          "electricityInvalid": "شناسه قبض برق معتبر نیست. مقدار را مطابق قالب شناسه قبض برق اصلاح کنید.",
+          "gasInvalid": "شماره اشتراک گاز معتبر نیست. مقدار را مطابق قالب شماره اشتراک گاز اصلاح کنید.",
+          "waterInvalid": "شناسه قبض آب معتبر نیست. مقدار را مطابق قالب شناسه قبض آب اصلاح کنید."
+        }
+      },
+      "removalDialog": {
+        "title": "درخواست حذف شناسه",
+        "description": "درخواست حذف این شناسه پس از ثبت، توسط پشتیبانی بررسی خواهد شد.",
+        "details": {
+          "energyType": "نوع انرژی",
+          "identifier": "شناسه قبض / اشتراک",
+          "accountTitle": "عنوان اشتراک",
+          "selectedPermit": "مجوز انتخاب‌شده"
+        },
+        "noAccountTitle": "----",
+        "noPermit": "مجوزی انتخاب نشده است",
+        "reason": "علت درخواست حذف",
+        "reasonPlaceholder": "علت حذف را انتخاب کنید",
+        "validation": {
+          "reasonRequired": "لطفا علت درخواست حذف را انتخاب کنید."
+        },
+        "submissionError": "ثبت درخواست حذف انجام نشد. لطفا دوباره تلاش کنید.",
+        "success": "درخواست حذف شناسه با موفقیت ثبت شد.",
+        "reasons": {
+          "duplicate": "شناسه تکراری است",
+          "incorrect": "اطلاعات شناسه نادرست است",
+          "noLongerNeeded": "دیگر به شناسه نیاز ندارم"
+        },
+        "notice": "ثبت این درخواست به معنی حذف فوری شناسه نیست. شناسه پس از بررسی و تأیید پشتیبانی حذف خواهد شد.",
+        "cancel": "انصراف",
+        "submit": "ثبت درخواست حذف"
+      }
+    },
+    "filter": {
+      "label": "فیلتر مشترکین",
+      "placeholder": "جست‌وجو بر اساس مشترک، ایمیل، شهر یا وضعیت"
+    },
+    "filters": {
+      "open": "باز کردن فیلترهای {column}",
+      "apply": "اعمال",
+      "remove": "حذف فیلتر",
+      "id": "فیلتر بر اساس شناسه مشترک",
+      "name": "فیلتر بر اساس نام مشترک",
+      "email": "فیلتر بر اساس ایمیل",
+      "subscription": "فیلتر بر اساس اشتراک",
+      "amountMin": "حداقل مبلغ تراکنش",
+      "amountMax": "حداکثر مبلغ تراکنش",
+      "createdFrom": "تاریخ ثبت‌نام از",
+      "createdTo": "تاریخ ثبت‌نام تا"
+    },
+    "columns": {
+      "id": "شناسه مشترک",
+      "name": "مشترک",
+      "email": "ایمیل",
+      "subscription": "اشتراک",
+      "amount": "مبلغ تراکنش",
+      "status": "وضعیت",
+      "city": "شهر",
+      "createdAt": "تاریخ ثبت‌نام"
+    },
+    "subscription": {
+      "basic": "پایه",
+      "standard": "استاندارد",
+      "premium": "ویژه"
+    },
+    "status": {
+      "active": "فعال",
+      "pending": "در انتظار",
+      "suspended": "معلق"
+    },
+    "city": {
+      "Tehran": "تهران",
+      "Shiraz": "شیراز",
+      "Isfahan": "اصفهان",
+      "Tabriz": "تبریز",
+      "Mashhad": "مشهد"
+    },
+    "table": {
+      "noData": "قبضی با مشخصات جست‌وجوشده یافت نشد."
+    }
+  },
+  "Support": {
+    "title": "درخواست‌های پشتیبانی",
+    "requestLabel": "درخواست",
+    "myRequests": "درخواست‌های من",
+    "requestCount": "{count} درخواست ثبت شده",
+    "searchPlaceholder": "جستجو با عنوان یا شماره درخواست",
+    "newRequest": "ثبت درخواست جدید",
+    "view": "مشاهده",
+    "noRequests": "هنوز درخواستی ثبت نکرده‌اید.",
+    "empty": "درخواستی با مشخصات جست‌وجوشده یافت نشد.",
+    "error": "دریافت اطلاعات درخواست‌ها با مشکل مواجه شد.",
+    "retry": "تلاش مجدد",
+    "clearFilters": "پاک کردن فیلترها",
+    "requestCreated": {
+      "title": "درخواست شما با موفقیت ثبت شد",
+      "description": "درخواست شما ثبت شد و از بخش پشتیبانی و درخواست‌ها قابل پیگیری است.",
+      "requestId": "شماره درخواست: {requestId}",
+      "view": "مشاهده درخواست"
+    },
+    "details": {
+      "pageTitle": "جزئیات درخواست",
+      "backToRequests": "بازگشت به درخواست‌ها",
+      "requestNumber": "درخواست",
+      "initialRequest": "درخواست اولیه",
+      "mockRequestContent": "این درخواست برای بررسی توسط تیم پشتیبانی ثبت شده است.",
+      "mockSupportResponse": "درخواست شما دریافت شد. نتیجه یا به‌روزرسانی‌های بعدی از همین بخش اطلاع‌رسانی می‌شود.",
+      "correspondence": "سوابق مکاتبات",
+      "attachments": "پیوست‌ها",
+      "viewAttachment": "مشاهده",
+      "downloadAttachment": "دریافت",
+      "fileTypes": {
+        "jpeg": "تصویر",
+        "png": "تصویر",
+        "pdf": "سند",
+        "doc": "سند",
+        "docx": "سند"
+      },
+      "error": "دریافت اطلاعات درخواست با مشکل مواجه شد.",
+      "notFound": "درخواست موردنظر پیدا نشد.",
+      "authors": {
+        "subscriber": "مشترک",
+        "support": "کارشناس پشتیبانی"
+      },
+      "information": {
+        "title": "اطلاعات درخواست",
+        "titleLabel": "عنوان درخواست",
+        "requestNumber": "شماره درخواست",
+        "category": "دسته‌بندی",
+        "currentStatus": "وضعیت فعلی",
+        "createdAt": "تاریخ ثبت",
+        "updatedAt": "آخرین بروزرسانی"
+      }
+    },
+    "newRequestDialog": {
+      "title": "ثبت درخواست جدید",
+      "description": "درخواست خود را ثبت کنید تا توسط تیم پشتیبانی بررسی شود.",
+      "requestTitle": "عنوان درخواست",
+      "requestTitlePlaceholder": "عنوان درخواست را وارد کنید",
+      "category": "دسته‌بندی",
+      "categoryPlaceholder": "دسته‌بندی را انتخاب کنید",
+      "requestDescription": "شرح درخواست",
+      "requestDescriptionPlaceholder": "مشکل یا درخواست خود را با جزئیات توضیح دهید",
+      "attachment": "فایل پیوست",
+      "optional": " (اختیاری)",
+      "submit": "ثبت درخواست",
+      "submitting": "در حال ثبت درخواست",
+      "submissionError": "ثبت درخواست انجام نشد. لطفاً دوباره تلاش کنید.",
+      "success": "درخواست پشتیبانی شما ثبت شد.",
+      "uploadMessage": "تصویر صفحه یا مدارک مرتبط را اینجا رها کنید",
+      "selectAttachment": "انتخاب فایل",
+      "retry": "تلاش مجدد",
+      "uploadErrorMessage": "بارگذاری فایل انجام نشد. لطفاً دوباره تلاش کنید.",
+      "validation": {
+        "titleRequired": "عنوان درخواست را وارد کنید.",
+        "categoryRequired": "دسته‌بندی را انتخاب کنید.",
+        "descriptionRequired": "شرح درخواست را وارد کنید."
+      }
+    },
+    "filters": {
+      "all": "همه",
+      "status": "وضعیت:",
+      "category": "دسته‌بندی:"
+    },
+    "statuses": {
+      "new": "جدید",
+      "inProgress": "در حال بررسی",
+      "resolved": "حل‌شده",
+      "closed": "بسته‌شده"
+    },
+    "categories": {
+      "registration": "ثبت‌نام و کد ساما",
+      "permits": "مجوزها",
+      "bills": "قبض‌ها و شناسه قبض",
+      "payments": "پرداخت و تراکنش",
+      "system": "خطای سامانه",
+      "other": "سایر"
+    },
+    "table": {
+      "requestNumber": "شماره درخواست",
+      "title": "عنوان درخواست",
+      "category": "دسته‌بندی",
+      "status": "وضعیت",
+      "createdAt": "تاریخ ثبت",
+      "updatedAt": "آخرین بروزرسانی",
+      "actions": "عملیات"
+    },
+    "tickets": {
+      "847021": {
+        "title": "کسر مبلغ بدون صدور رسید پرداخت",
+        "description": "در تاریخ ۲۳ مهر ۱۴۰۵ قبض برق با شناسه ۹۸۰۱۱۴۵۶۷۳۳۰۱۲ را از طریق درگاه پرداخت کردم و مبلغ از حساب بانکی کسر شد، اما رسید پرداخت صادر نشده و وضعیت قبض همچنان «پرداخت‌نشده» نمایش داده می‌شود. تصویر رسید بانکی و صفحه قبض پیوست شده است.",
+        "supportResponse": "قبض برق با شناسه ۹۸۰۱۱۴۵۶۷۳۳۰۱۲ پرداخت شده اما رسید صادر نشده است. تصویر رسید بانکی پیوست شد.",
+        "supportUpdate": "درخواست شما دریافت شد و برای استعلام وضعیت تراکنش به واحد پرداخت ارجاع شده است. نتیجه بررسی از همین بخش اطلاع‌رسانی خواهد شد.",
+        "attachments": {
+          "paymentReceipt": "رسید بانکی - ۲۳ مهر.jpg",
+          "billImage": "صفحه قبض برق.png",
+          "bankReceipt": "رسید بانکی - ۲۳ مهر.jpg"
+        }
+      },
+      "846993": {
+        "title": "عدم نمایش قبض گاز دوره مهر"
+      },
+      "846815": {
+        "title": "خطا در بارگذاری صفحه پرونده مشترک"
+      },
+      "846402": {
+        "title": "پیشنهاد بهبود گزارش مصرف"
+      },
+      "845710": {
+        "title": "استعلام وضعیت مجوز اصناف"
+      },
+      "845264": {
+        "title": "دریافت مجدد کد ساما"
+      }
+    }
+  },
+  "ErrorBoundary": {
+    "title": "مشکلی پیش آمد",
+    "description": "نمایش این بخش با خطا مواجه شد. لطفاً دوباره تلاش کنید.",
+    "retry": "تلاش مجدد"
+  },
+  "Marker": {
+    "systemMessage": "پیام سیستم",
+    "notification": "اعلان جدید",
+    "thinking": "در حال پردازش...",
+    "dateSeparator": "۶ مهر ۱۴۰۵",
+    "unreadSeparator": "پیام‌های خوانده‌نشده",
+    "variants": {
+      "default": "نشانگر پیش‌فرض",
+      "muted": "یادداشت کم‌رنگ",
+      "outline": "وضعیت با کادر",
+      "status": "وضعیت گفتگو",
+      "success": "انجام شد",
+      "warning": "نیازمند توجه",
+      "destructive": "عملیات ناموفق بود",
+      "info": "اطلاعات"
+    },
+    "alignments": {
+      "start": "تراز ابتدا",
+      "center": "تراز میان",
+      "end": "تراز انتها"
+    }
+  },
+  "Errors": {
+    "unauthorized": "دسترسی غیرمجاز. نشست شما منقضی شده است.",
+    "redirect": "نشست شما منقضی شده است. در حال انتقال به صفحه ورود...",
+    "forbiddenTitle": "دسترسی ممنوع",
+    "forbiddenDescription": "شما اجازه مشاهده این صفحه را ندارید.",
+    "backToHome": "بازگشت به خانه",
+    "serverError": "خطایی در سرور رخ داد. لطفاً بعداً دوباره تلاش کنید."
+  }
+}

@@ -1,0 +1,828 @@
+{
+  "Common": {
+    "loading": "Loading ...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "currency": "Tooman",
+    "attachment": {
+      "dropzone": "Drop files here or choose a file",
+      "selectFile": "Select a file",
+      "maxSize": "Maximum file size: {size}",
+      "maxSizeError": "The file must not exceed {size}.",
+      "sizeBytes": "{size} B",
+      "sizeKilobytes": "{size} KB",
+      "sizeMegabytes": "{size} MB",
+      "uploading": "Uploading {progress}%",
+      "uploadError": "Upload failed",
+      "download": "Download {name}",
+      "remove": "Remove {name}",
+      "retry": "Retry uploading {name}",
+      "done": "Uploaded"
+    },
+    "theme": {
+      "loading": "Loading theme preference",
+      "switchTo": "Switch to {theme} mode",
+      "light": "light",
+      "dark": "dark"
+    },
+    "table": {
+      "noData": "No data available.",
+      "rowNumber": "Row",
+      "page": "Page",
+      "of": "of",
+      "rowsPerPage": "Rows per page",
+      "next": "Next page",
+      "previous": "Previous page",
+      "applyFilters": "Apply",
+      "removeFilter": "Remove filter",
+      "clearFilters": "Clear filters"
+    },
+    "pagination": {
+      "navigation": "Pagination navigation",
+      "previous": "Previous",
+      "next": "Next",
+      "goToPage": "Go to page {page}"
+    },
+    "progress": {
+      "ariaLabel": "Progress",
+      "fileUploading": "File Uploading",
+      "completed": "Completed",
+      "restart": "Restart",
+      "storageQuotaUsage": "Storage / Quota Usage",
+      "fileName": "subscriber-documents.zip",
+      "percent": "{value}%",
+      "storageUsed": "7.2 GB of 10 GB used",
+      "indeterminate": "Progress is being calculated",
+      "rtlDirectionCheck": "RTL direction check"
+    },
+    "scrollArea": {
+      "title": "Scroll area",
+      "verticalWithMaxHeight": "Vertical scrolling with maximum height",
+      "horizontal": "Horizontal scrolling",
+      "both": "Horizontal and vertical scrolling",
+      "rtlDirectionCheck": "RTL direction check",
+      "item": "Item {index}"
+    },
+    "separator": {
+      "sectionA": "Section A",
+      "sectionB": "Section B",
+      "rtlCheck": "RTL direction check",
+      "horizontal": "Horizontal separator",
+      "vertical": "Vertical separator",
+      "spacingSm": "Small spacing",
+      "spacingMd": "Medium spacing",
+      "spacingLg": "Large spacing"
+    },
+    "lineChart": {
+      "title": "Monthly consumption trend",
+      "subtitle": "Bill ID: 98011245677301 · 12-month period · Unit: kWh",
+      "seriesLabel": "Consumption",
+      "selectedRangeLabel": "Selected period",
+      "value": "{value}",
+      "months": {
+        "mehr": "Mehr",
+        "aban": "Aban",
+        "azar": "Azar",
+        "dey": "Dey",
+        "bahman": "Bahman",
+        "esfand": "Esfand",
+        "farvardin": "April",
+        "ordibehesht": "May",
+        "khordad": "June",
+        "tir": "July",
+        "mordad": "August",
+        "shahrivar": "September"
+      },
+      "years": {
+        "1404": "1404",
+        "1405": "1405"
+      }
+    }
+  },
+  "PageLoading": {
+    "message": "Loading ...",
+    "logoAlt": "Sama logo"
+  },
+  "Auth": {
+    "resendTo": "Resend in next",
+    "resend": "Resend"
+  },
+  "Form": {
+    "delete": "Delete",
+    "submit": "Submit"
+  },
+  "AlertDialog": {
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  },
+  "Dialog": {
+    "close": "Close dialog"
+  },
+  "Drawer": {
+    "close": "Close drawer"
+  },
+  "Autocomplete": {
+    "selectOption": "Select an option",
+    "search": "Search...",
+    "noOptionsFound": "No options found."
+  },
+  "Sidebar": {
+    "brand": "Sama Subscribers Portal",
+    "brandInfo": "Updated Information",
+    "navigation": "Main navigation",
+    "dashboard": "Dashboard",
+    "bills": "My Bills",
+    "reports": "Reports",
+    "subscribers": "Subscribers",
+    "users": "Users",
+    "support": "Support",
+    "settings": "Settings",
+    "selectedPermit": "Selected permit",
+    "reportName": "Central power plant operating report",
+    "reportLocation": "Shams Abad Industrial Town",
+    "expired": "Expired",
+    "changeReport": "Change permit",
+    "subscriberServices": "Subscriber services",
+    "open": "Open sidebar",
+    "close": "Close sidebar"
+  },
+  "DashboardHeader": {
+    "pages": {
+      "dashboard": {
+        "title": "Home",
+        "subtitle": "Welcome back! Here is an overview of your energy status."
+      },
+      "bills": {
+        "title": "My bills",
+        "subtitle": "View and manage your current bills and payments."
+      },
+      "reports": {
+        "title": "Consumption reports",
+        "subtitle": "Review your energy consumption and reports."
+      },
+      "subscribers": {
+        "title": "Subscriber profile",
+        "subtitle": "View and manage your subscriber details."
+      },
+      "users": {
+        "title": "Users and access",
+        "subtitle": "Manage users and their access levels."
+      },
+      "settings": {
+        "title": "Account settings",
+        "subtitle": "Manage your account preferences and settings."
+      },
+      "support": {
+        "title": "Support requests",
+        "subtitle": "Submit requests, track their status, and review expert responses."
+      }
+    },
+    "notifications": "Notifications",
+    "accountMenu": "Open account menu",
+    "accountName": "Aria Industries",
+    "accountType": "Business subscriber account",
+    "signedIn": "You are signed in",
+    "signOut": "Sign out",
+    "userName": "Ali Rezaee"
+  },
+
+  "DashboardSummary": {
+    "currency": "Toman",
+    "electricity": {
+      "title": "Electricity subscriptions",
+      "valueLabel": "identifiers"
+    },
+    "gas": {
+      "title": "Gas subscriptions",
+      "valueLabel": "identifiers"
+    },
+    "water": {
+      "title": "Water subscriptions",
+      "valueLabel": "identifiers"
+    },
+    "unpaidBills": {
+      "title": "Unpaid bills",
+      "valueLabel": "bills",
+      "totalLabel": "Total"
+    }
+  },
+  "StateCard": {
+    "currency": "Toman",
+    "debt": {
+      "title": "Total bill debt",
+      "description": "{count} unpaid bills • {overdue}",
+      "noOverdue": "No overdue balance",
+      "overdue": "{amount} Toman overdue balance"
+    },
+    "caseStatus": {
+      "title": "Case status",
+      "active": "Active",
+      "description": "Subscriber case has been approved"
+    },
+    "samaCode": {
+      "title": "Sama code",
+      "description": "Your unique identifier in the system"
+    }
+  },
+  "Home": { "title": "Home" },
+  "Landing": {
+    "title": "Sama Subscribers Portal",
+    "description": "Manage your Sama subscription services in one place."
+  },
+  "Login": { "title": "Login" },
+  "Register": { "title": "Register" },
+  "ForgotPassword": { "title": "Forgot password" },
+  "Reports": { "title": "Reports" },
+  "Bills": {
+    "title": "Bills",
+    "errorLoadingPage": "Error loading bills!",
+    "errorMessage": "We couldn't retrieve your bill information.",
+    "retry": "Try again",
+    "listTitle": "Bill identifiers for this permit",
+    "registeredCount": "{count} identifiers registered",
+    "sortBy": "Sort by: newest issue date",
+    "sortLabel": "Sort bills",
+    "sortPrefix": "Sort by:",
+    "sortOptions": {
+      "idDesc": "Newest bill identifier",
+      "idAsc": "Oldest bill identifier",
+      "amountDesc": "Highest bill amount",
+      "amountAsc": "Lowest bill amount"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by bill identifier",
+      "energyType": "Energy type",
+      "status": "Payment status",
+      "all": "All"
+    },
+    "columns": {
+      "energy": "Energy type",
+      "id": "Bill identifier",
+      "account": "Name or subscription title",
+      "period": "Latest period",
+      "amount": "Latest bill amount",
+      "paymentStatus": "Payment status",
+      "actions": "Actions"
+    },
+    "energy": { "electricity": "Electricity", "gas": "Gas", "water": "Water" },
+    "status": {
+      "paid": "Paid",
+      "unpaid": "Unpaid",
+      "pending": "Payment under review"
+    },
+    "periods": { "shahrivar": "Shahrivar 1405", "mordad": "Mordad 1405" },
+    "accounts": {
+      "centralPlant": "Central plant — production line 1",
+      "centralPlantGenerator": "Central plant — generator",
+      "warehouseTwo": "Warehouse No. 2",
+      "centralOffice": "Central administrative building",
+      "centralOfficeHeating": "Central administrative building — heating",
+      "specialElectricity": "Special electricity substation"
+    },
+    "locations": {
+      "shamsAbad": "Shams Abad Industrial Town",
+      "karaj": "Karaj Special Road, km 14",
+      "tehran": "Tehran, Baharestan St."
+    },
+    "currency": "Toman",
+    "dueIn": "{day} days until due",
+    "overdue": "{day} days overdue",
+    "paidOn": "Settled on {day} {month}",
+    "viewDetails": "View details",
+    "details": {
+      "pageTitle": "Bill details",
+      "backToBills": "Back to my bills",
+      "error": "We couldn't retrieve this bill.",
+      "notFound": "The requested bill could not be found.",
+      "summary": {
+        "energy": "Energy type",
+        "billId": "Bill ID",
+        "period": "Latest billing period",
+        "amount": "Bill amount",
+        "status": "Payment status"
+      },
+      "tabs": {
+        "label": "Bill detail sections",
+        "original": "Original bill",
+        "consumption": "Consumption history",
+        "paymentHistory": "Payment history",
+        "empty": "{section} will be available soon."
+      },
+      "consumptionHistory": {
+        "summary": {
+          "total": "Total {value} {unit}",
+          "average": "Average {value} {unit} per period",
+          "increase": "{value}% increase from the previous period",
+          "decrease": "{value}% decrease from the previous period"
+        },
+        "chart": {
+          "title": "Energy consumption trend",
+          "subtitle": "Bill ID: {id} · Unit: {unit}",
+          "series": "Monthly consumption",
+          "selectedRange": "Selected range",
+          "rangeButton": "Range: {from} to {to}",
+          "from": "select start",
+          "to": "select end",
+          "years": { "previous": "1404", "current": "1405" }
+        },
+        "tableTitle": "Consumption history",
+        "tableNotice": "Scroll horizontally to view all columns.",
+        "columns": {
+          "year": "Year",
+          "period": "Period",
+          "issuedAt": "Issue date",
+          "status": "Status",
+          "startDate": "From date",
+          "endDate": "To date",
+          "consumption": "Consumption",
+          "dailyAverage": "Daily average",
+          "payableAmount": "Payable amount",
+          "periodAmount": "Period amount"
+        },
+        "error": "Unable to load consumption history.",
+        "retry": "Retry",
+        "empty": "No consumption history is available."
+      },
+      "paymentHistory": {
+        "title": "Payment history",
+        "count": "{count} payments for bill ID {id}",
+        "searchPlaceholder": "Search by tracking code, bank, or date",
+        "empty": "No payment history matches your search.",
+        "columns": {
+          "date": "Payment date",
+          "amount": "Paid amount",
+          "bank": "Bank name",
+          "trackingCode": "Tracking code",
+          "channel": "Payment channel"
+        },
+        "banks": {
+          "Mellat": "Mellat Bank",
+          "Melli Iran": "Melli Iran Bank",
+          "Saman": "Saman Bank",
+          "Tejarat": "Tejarat Bank"
+        },
+        "channels": {
+          "onlineGateway": "Online gateway",
+          "mobileBank": "Mobile banking",
+          "autoDebit": "Auto debit"
+        }
+      },
+      "subscription": {
+        "title": "Subscription details",
+        "accountTitle": "Subscription title",
+        "energyType": "Energy type",
+        "id": "Bill ID",
+        "location": "Usage location",
+        "subscriber": "Subscriber name"
+      },
+      "bill": {
+        "title": "Bill details",
+        "period": "Billing period",
+        "startDate": "Period start date",
+        "endDate": "Period end date",
+        "consumption": "Period consumption",
+        "issuedAt": "Issue date",
+        "dueDate": "Payment due date"
+      },
+      "amount": {
+        "title": "Bill amount",
+        "period": "Period amount",
+        "tax": "Value added tax",
+        "fee": "Energy charges",
+        "insurance": "Insurance",
+        "previousDebt": "Previous debt",
+        "payable": "Total payable"
+      },
+      "payment": {
+        "payable": "Payable amount",
+        "status": "Payment status",
+        "dueDate": "Payment due",
+        "paymentId": "Payment ID",
+        "dueDateWithRemaining": "{date} ({count} days remaining)",
+        "dueDateOverdue": "{date} ({count} days overdue)",
+        "billId": "Bill ID",
+        "trackingCode": "Payment tracking code",
+        "notices": {
+          "pendingTitle": "Payment is under review",
+          "pending": "Your payment is under review. It may take a few minutes to update.",
+          "paidTitle": "Payment confirmed",
+          "paid": "Payment date: {date}"
+        },
+        "actions": {
+          "pay": "Pay bill",
+          "checkStatus": "Check payment status",
+          "download": "Download bill"
+        }
+      }
+    },
+    "latestBills": {
+      "title": "Latest bills",
+      "unpaidCount": "{count} bills need payment",
+      "error": "We couldn't retrieve the latest bills.",
+      "empty": "There are no bills to show.",
+      "retry": "Try again",
+      "card": {
+        "title": "Latest {energy} bill",
+        "dueDate": "Payment due",
+        "period": "Billing period",
+        "pay": "Pay bill",
+        "settled": "Paid",
+        "viewDetails": "View details"
+      }
+    },
+    "empty": "No bills match the selected filters.",
+    "emptySearch": "No bills match your search.",
+    "emptyByPermit": "No bill identifiers were found for the selected permit.",
+    "changePermit": "Change permit",
+    "pagination": {
+      "previous": "Previous page",
+      "next": "Next page",
+      "page": "Page {page}",
+      "summary": "Showing 1 to {count} of 8"
+    }
+  },
+  "Subscribers": {
+    "title": "Subscribers",
+    "stateCards": {
+      "samaCode": {
+        "title": "Sama code",
+        "description": "Your unique identifier in the system"
+      },
+      "caseStatus": {
+        "title": "Case status",
+        "active": "Active",
+        "description": "Subscriber case has been approved"
+      },
+      "billIdentifiers": {
+        "title": "Related bill identifiers",
+        "description": "Registered for the selected permit",
+        "countLabel": "identifiers",
+        "count": "5"
+      }
+    },
+    "profile": {
+      "types": {
+        "individual": "Individual",
+        "legal": "Legal entity"
+      },
+      "details": {
+        "title": {
+          "individual": "Registered subscriber information",
+          "legal": "Registered organization information"
+        },
+        "companyName": "Company name",
+        "nationalId": "National ID",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "permitHolderNationalCode": "Permit holder national code",
+        "dateOfBirth": "Date of birth",
+        "mobile": "Mobile number",
+        "province": "Province",
+        "postalCode": "Postal code",
+        "address": "Address"
+      },
+      "permit": {
+        "title": "Permit information",
+        "organization": "Issuing organization",
+        "businessId": "Business ID",
+        "guildCode": "Guild code",
+        "holderType": "Permit holder type",
+        "issueDate": "Permit issue date",
+        "expiryDate": "Permit expiry date / status",
+        "activityType": "Activity type"
+      },
+      "error": "We couldn't retrieve the subscriber profile.",
+      "retry": "Try again"
+    },
+    "billIdentifiers": {
+      "title": "Related bill identifiers",
+      "description": "{count} identifiers registered for the selected permit",
+      "columns": {
+        "energyType": "Energy type",
+        "id": "Bill / subscription ID",
+        "accountTitle": "Subscription title or details",
+        "status": "Identifier / request status",
+        "actions": "Actions"
+      },
+      "energy": {
+        "electricity": "Electricity",
+        "gas": "Gas",
+        "water": "Water"
+      },
+      "status": {
+        "active": "Active",
+        "removalPending": "Removal review pending"
+      },
+      "actions": {
+        "add": "Add identifier",
+        "requestRemoval": "Request removal",
+        "removalRequested": "Request submitted"
+      },
+      "notice": "Adding an identifier is recorded after validation without expert approval. Removing one requires a request and expert approval; its bill and payment history remains available until approval.",
+      "error": "We couldn't retrieve the bill identifiers.",
+      "retry": "Try again",
+      "empty": "No bill identifiers are registered for the selected permit.",
+      "dialog": {
+        "title": "Add bill identifier",
+        "description": "The new identifier will be added to the selected permit.",
+        "selectedPermit": "Selected permit",
+        "noPermit": "No permit is selected",
+        "energyType": "Energy type",
+        "identifier": {
+          "electricity": "Electricity bill identifier",
+          "gas": "Gas subscription number",
+          "water": "Water bill identifier"
+        },
+        "identifierPlaceholder": {
+          "electricity": "Enter the electricity bill identifier",
+          "gas": "Enter the gas subscription number",
+          "water": "Enter the water bill identifier"
+        },
+        "identifierHint": "The identifier is validated and checked for duplicates for this permit before it is registered.",
+        "submissionError": "The identifier could not be registered. Please try again.",
+        "success": "The identifier was added successfully.",
+        "cancel": "Cancel",
+        "submit": "Add identifier",
+        "energy": {
+          "electricity": "Electricity",
+          "gas": "Gas",
+          "water": "Water"
+        },
+        "validation": {
+          "electricityRequired": "Enter the electricity bill identifier.",
+          "gasRequired": "Enter the gas subscription number.",
+          "waterRequired": "Enter the water bill identifier.",
+          "electricityInvalid": "The electricity bill identifier is invalid. Enter a valid electricity bill identifier.",
+          "gasInvalid": "The gas subscription number is invalid. Enter a valid gas subscription number.",
+          "waterInvalid": "The water bill identifier is invalid. Enter a valid water bill identifier."
+        }
+      },
+      "removalDialog": {
+        "title": "Request identifier removal",
+        "description": "Your removal request will be reviewed by support after submission.",
+        "details": {
+          "energyType": "Energy type",
+          "identifier": "Bill / subscription ID",
+          "accountTitle": "Subscription title",
+          "selectedPermit": "Selected permit"
+        },
+        "noAccountTitle": "No title has been provided",
+        "noPermit": "No permit is selected",
+        "reason": "Reason for removal",
+        "reasonPlaceholder": "Select a removal reason",
+        "validation": {
+          "reasonRequired": "Select a reason for the removal request."
+        },
+        "submissionError": "The removal request could not be submitted. Please try again.",
+        "success": "The identifier removal request was submitted successfully.",
+        "reasons": {
+          "duplicate": "Duplicate identifier",
+          "incorrect": "Incorrect identifier details",
+          "noLongerNeeded": "No longer needed"
+        },
+        "notice": "Submitting this request does not remove the identifier immediately. The identifier will be removed after support approval.",
+        "cancel": "Cancel",
+        "submit": "Submit removal request"
+      }
+    },
+    "Error": {
+      "title": "The selected permit has expired.",
+      "messageStart": "Case and identifier information is view-only; adding or removing identifiers is unavailable."
+    },
+    "filter": {
+      "label": "Filter subscribers",
+      "placeholder": "Search by subscriber, email, city, or status"
+    },
+    "filters": {
+      "open": "Open filters for {column}",
+      "apply": "Apply",
+      "remove": "Remove filter",
+      "id": "Filter by subscriber ID",
+      "name": "Filter by subscriber name",
+      "email": "Filter by email",
+      "subscription": "Filter by subscription",
+      "amountMin": "Minimum transaction amount",
+      "amountMax": "Maximum transaction amount",
+      "createdFrom": "Registration date from",
+      "createdTo": "Registration date to"
+    },
+    "columns": {
+      "id": "Subscriber ID",
+      "name": "Subscriber",
+      "email": "Email",
+      "subscription": "Subscription",
+      "amount": "Transaction amount",
+      "status": "Status",
+      "city": "City",
+      "createdAt": "Registration date"
+    },
+    "subscription": {
+      "basic": "Basic",
+      "standard": "Standard",
+      "premium": "Premium"
+    },
+    "status": {
+      "active": "Active",
+      "pending": "Pending",
+      "suspended": "Suspended"
+    },
+    "city": {
+      "Tehran": "Tehran",
+      "Shiraz": "Shiraz",
+      "Isfahan": "Isfahan",
+      "Tabriz": "Tabriz",
+      "Mashhad": "Mashhad"
+    },
+    "table": {
+      "noData": "No subscribers match your search."
+    }
+  },
+  "Support": {
+    "title": "Support requests",
+    "requestLabel": "requests",
+    "myRequests": "My requests",
+    "requestCount": "{count} requests registered",
+    "searchPlaceholder": "Search by request title or number",
+    "newRequest": "Submit a new request",
+    "view": "View",
+    "noRequests": "You have not submitted any requests yet.",
+    "empty": "No requests match your search criteria.",
+    "error": "We couldn't retrieve your support requests.",
+    "retry": "Try again",
+    "clearFilters": "Clear filters",
+    "requestCreated": {
+      "title": "Your request was submitted successfully",
+      "description": "Your request has been submitted and can be tracked in the support section. Request number: {requestId}",
+      "requestId": "Request Id: {requestId}",
+      "view": "View Request"
+    },
+    "details": {
+      "pageTitle": "Request details",
+      "backToRequests": "Back to requests",
+      "requestNumber": "Request #{id}",
+      "initialRequest": "Initial request",
+      "mockRequestContent": "This request has been registered for review by the support team.",
+      "mockSupportResponse": "Your request has been received. We will share any updates here.",
+      "correspondence": "Correspondence history",
+      "attachments": "Attachments",
+      "viewAttachment": "View",
+      "downloadAttachment": "Download",
+      "fileTypes": {
+        "jpeg": "JPEG image",
+        "png": "PNG image",
+        "pdf": "PDF document",
+        "doc": "Word document",
+        "docx": "Word document"
+      },
+      "error": "We couldn't retrieve the request details.",
+      "notFound": "The requested support request could not be found.",
+      "authors": {
+        "subscriber": "Subscriber",
+        "support": "Support specialist"
+      },
+      "information": {
+        "title": "Request information",
+        "titleLabel": "Request title",
+        "requestNumber": "Request number",
+        "category": "Category",
+        "currentStatus": "Current status",
+        "createdAt": "Created at",
+        "updatedAt": "Last updated"
+      }
+    },
+    "newRequestDialog": {
+      "title": "Submit a new request",
+      "description": "Submit your request for our support team to review.",
+      "requestTitle": "Request title",
+      "requestTitlePlaceholder": "Enter your request title",
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "requestDescription": "Request description",
+      "requestDescriptionPlaceholder": "Describe your issue or request in detail",
+      "attachment": "Attachment (optional)",
+      "optional": " (optional)",
+      "submit": "Submit request",
+      "submitting": "Submitting request",
+      "submissionError": "Your request could not be submitted. Please try again.",
+      "success": "Your support request has been submitted.",
+      "uploadMessage": "Drop a screenshot or relevant documents here",
+      "selectAttachment": "Select file",
+      "retry": "Try again",
+      "uploadErrorMessage": "The file could not be uploaded. Please try again.",
+      "validation": {
+        "titleRequired": "Enter a request title.",
+        "categoryRequired": "Select a category.",
+        "descriptionRequired": "Enter a request description."
+      }
+    },
+    "filters": {
+      "all": "All",
+      "status": "Request status",
+      "category": "Category"
+    },
+    "statuses": {
+      "new": "New",
+      "inProgress": "In progress",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "categories": {
+      "registration": "Registration and Sama code",
+      "permits": "Permits",
+      "bills": "Bills and bill identifiers",
+      "payments": "Payments and transactions",
+      "system": "System issue",
+      "other": "Other"
+    },
+    "table": {
+      "requestNumber": "Request number",
+      "title": "Request title",
+      "category": "Category",
+      "status": "Status",
+      "createdAt": "Created at",
+      "updatedAt": "Last updated",
+      "actions": "Actions"
+    },
+    "tickets": {
+      "847021": {
+        "title": "Payment deducted without receipt",
+        "description": "On 23 Mehr 1405, I paid the electricity bill with identifier 98011456733012 through the payment gateway and the amount was deducted from my bank account. However, a payment receipt was not issued and the bill is still shown as unpaid. The bank receipt and bill page are attached.",
+        "supportResponse": "The electricity bill with identifier 98011456733012 has been paid, but its receipt has not been issued. The bank receipt is attached.",
+        "supportUpdate": "Your request has been received and referred to the payments team to check the transaction status. The outcome will be shared here.",
+        "attachments": {
+          "paymentReceipt": "Bank receipt - 23 Mehr.jpg",
+          "billImage": "Electricity bill page.png",
+          "bankReceipt": "Bank receipt - 23 Mehr.jpg"
+        }
+      },
+      "846993": {
+        "title": "Mehr gas bill is not displayed"
+      },
+      "846815": {
+        "title": "Error loading subscriber profile"
+      },
+      "846402": {
+        "title": "Suggestion to improve the consumption report"
+      },
+      "845710": {
+        "title": "Check the business permit status"
+      },
+      "845264": {
+        "title": "Request a new Sama code"
+      }
+    }
+  },
+  "PermitSelectionHeader": {
+    "title": "Select a permit",
+    "subtitle": "Select the permit you want to use to enter the portal."
+  },
+  "AppAlert": {
+    "title": "Important alert",
+    "separator": "—",
+    "messageStart": "One of your permits expires in",
+    "highlightedMessage": "18 days",
+    "messageEnd": "",
+    "link": "View permit"
+  },
+  "Users": {
+    "title": "Users and access"
+  },
+  "Settings": {
+    "title": "Account settings"
+  },
+  "ErrorBoundary": {
+    "title": "Something went wrong",
+    "description": "This section could not be displayed. Please try again.",
+    "retry": "Try again"
+  },
+  "Marker": {
+    "systemMessage": "System message",
+    "notification": "New notification",
+    "thinking": "Thinking...",
+    "dateSeparator": "September 28, 2026",
+    "unreadSeparator": "New messages",
+    "variants": {
+      "default": "Default marker",
+      "muted": "Muted note",
+      "outline": "Outlined status",
+      "status": "Conversation status",
+      "success": "Completed",
+      "warning": "Needs attention",
+      "destructive": "Action failed",
+      "info": "Information"
+    },
+    "alignments": {
+      "start": "Start aligned",
+      "center": "Center aligned",
+      "end": "End aligned"
+    }
+  },
+  "Errors": {
+    "unauthorized": "Unauthorized access. Your session has expired.",
+    "redirect": "Session expired. Redirecting to login...",
+    "forbiddenTitle": "Access denied",
+    "forbiddenDescription": "You do not have permission to view this page.",
+    "backToHome": "Back to home",
+    "serverError": "A server error occurred. Please try again later."
+  }
+}
